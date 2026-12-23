@@ -1,0 +1,41 @@
+{
+  "common": [
+    "05_*/*/protocol/dataset_protocol.json",
+    "05_*/*/protocol/geometry.npz",
+    "05_*/*/tables/data_manifest.csv",
+    "05_*/*/data/train/*/*.npz",
+    "05_*/*/data/validation/*/*.npz",
+    "06_*/*/configs/dataset_views.json",
+    "06_*/*/configs/normalization_train7000_only.json",
+    "06_*/*/manifests/train_7000.csv",
+    "06_*/*/manifests/validation_1000.csv",
+    "04_*/*/cache/G_L6.npy",
+    "08_*/*/protocol/score_lookup_geometry.npz"
+  ],
+  "direct": [
+    "10_*/*/protocol/monitor_validation24.csv",
+    "10_*/*/cache/teacher_2048_0.npz",
+    "10_*/*/cache/teacher_4096_5.npz",
+    "13_*/*/protocol/registration.json",
+    "13_*/*/protocol/variants.json",
+    "13_*/*/reports/correctness_gate.json"
+  ],
+  "dense": [
+    "10_*/*/protocol/monitor_validation24.csv",
+    "14_*/*/protocol/stage14_freeze.json",
+    "14_*/*/protocol/inherited_sha256.json",
+    "14_*/*/reports/development_analysis_complete.json"
+  ],
+  "closure": [
+    "15B_*/*/protocol/frozen_protocol.json",
+    "15B_*/*/protocol/head_fit.csv",
+    "15B_*/*/protocol/head_holdout.csv",
+    "15B_*/*/cache/actions/s2026_id*.npz"
+  ],
+  "local": [
+    "15B_*/*/protocol/frozen_protocol.json",
+    "15B_*/*/protocol/head_fit.csv",
+    "15B_*/*/cache/actions/s2026_id*.npz",
+    "15B_*/*/checkpoints/closure_full_s2026_selected.pt"
+  ]
+}
