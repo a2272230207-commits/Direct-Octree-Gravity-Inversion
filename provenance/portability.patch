@@ -1,0 +1,55 @@
+--- experiment/12_粗层密度增强与轻量GNN/20261104_development2k/code/network12.py
++++ code/network12.py
+@@ -116,8 +116,8 @@
+             state=state+.1*layer(torch.cat([state,pooled],-1))
+         return state
+ 
+-def load_model(path,geometry):
++def load_model(path,geometry,device='cuda'):
+     checkpoint=torch.load(path,map_location='cpu',weights_only=True)
+-    model=DensityNet12(geometry,checkpoint.get('spec',BASE_SPECS['S0'])).cuda()
++    model=DensityNet12(geometry,checkpoint.get('spec',BASE_SPECS['S0'])).to(device)
+     model.load_state_dict(checkpoint['model'])
+     return model,checkpoint
+--- experiment/11_节点密度优化与物理约束/20261104_development2k/code/profiled_inference.py
++++ code/profiled_inference.py
+@@ -6,10 +6,10 @@
+ 
+ @torch.no_grad()
+ def generate(model,gz,planner,cap,policy,norm,max_parent=5,trace=False):
+-    torch.cuda.synchronize()
++    torch.cuda.synchronize(gz.device) if gz.is_cuda else None
+     start=time.perf_counter()
+     live=LiveNodes(model,gz)
+-    torch.cuda.synchronize()
++    torch.cuda.synchronize(gz.device) if gz.is_cuda else None
+     network_seconds=time.perf_counter()-start
+     copy_seconds=0.
+     callback_seconds=0.
+@@ -22,7 +22,7 @@
+             node_ids=ids[mask]
+             if not len(node_ids):
+                 continue
+-            torch.cuda.synchronize()
++            torch.cuda.synchronize(gz.device) if gz.is_cuda else None
+             compute_start=time.perf_counter()
+             state,rho=live.fetch(level,node_ids)
+             if policy=='structure':
+@@ -32,7 +32,7 @@
+                 z=model.split_logits(state,rho,node_ids,level)[0]
+                 mean,std=norm[str(level)]
+                 score=(z*std+mean)*(.01/8**level)
+-            torch.cuda.synchronize()
++            torch.cuda.synchronize(gz.device) if gz.is_cuda else None
+             network_seconds+=time.perf_counter()-compute_start
+             copy_start=time.perf_counter()
+             values[mask]=score.cpu().numpy()
+@@ -55,7 +55,7 @@
+             groups.append(rho)
+             order.extend(positions.tolist())
+     leaf=torch.cat(groups,1)[:,gpu_index(np.argsort(order),gz.device)]
+-    torch.cuda.synchronize()
++    torch.cuda.synchronize(gz.device) if gz.is_cuda else None
+     network_seconds+=time.perf_counter()-gather_start
+     return tree,leaf,dict(network_seconds=network_seconds,score_D2H_copy_seconds=copy_seconds,
+         IPC_callback_overhead_seconds=max(0.,tree['worker_callback_seconds']-callback_seconds),

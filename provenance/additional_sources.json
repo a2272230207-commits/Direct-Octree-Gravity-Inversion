@@ -1,0 +1,506 @@
+[
+  {
+    "file": "code/networks.py",
+    "source": "07_基础密度网络与学习型分裂策略/20261103_development2k_v1/code/networks.py",
+    "source_sha256": "5ba5db969698562cd7f0804e37dc0f7fcfcbc064708ae8d57d8f68e0e0e4b1b3",
+    "packaged_sha256": "5ba5db969698562cd7f0804e37dc0f7fcfcbc064708ae8d57d8f68e0e0e4b1b3",
+    "change": "byte-identical"
+  },
+  {
+    "file": "checkpoints/DensityNet_s2026_best.pt",
+    "source": "14_最终模型冻结与独立测试/20261106_selected10k/checkpoints/DensityNet_s2026_best.pt",
+    "source_sha256": "c9990338e17c1136bdfa2e74585b982f0f71e37b022c34df678e07f7f6ed715a",
+    "packaged_sha256": "c9990338e17c1136bdfa2e74585b982f0f71e37b022c34df678e07f7f6ed715a",
+    "change": "byte-identical"
+  },
+  {
+    "file": "checkpoints/closure_full_s2026_selected.pt",
+    "source": "15B_预算感知学习型拓扑优化/20261108_development/checkpoints/closure_full_s2026_selected.pt",
+    "source_sha256": "311dd55c69579beb02a1fc77f46dedcea015cc24c0ae28f8239e1860519c1ba4",
+    "packaged_sha256": "311dd55c69579beb02a1fc77f46dedcea015cc24c0ae28f8239e1860519c1ba4",
+    "change": "byte-identical"
+  },
+  {
+    "file": "checkpoints/local_matched_s2026_selected.pt",
+    "source": "15B_预算感知学习型拓扑优化/20261108_development/checkpoints/local_matched_s2026_selected.pt",
+    "source_sha256": "25341845eb0c85206bdc4477561606a732f25aff0d6547be15a5c511adde91d2",
+    "packaged_sha256": "25341845eb0c85206bdc4477561606a732f25aff0d6547be15a5c511adde91d2",
+    "change": "byte-identical"
+  },
+  {
+    "file": "checkpoints/DensityNet_s2027_best.pt",
+    "source": "14_最终模型冻结与独立测试/20261106_selected10k/checkpoints/DensityNet_s2027_best.pt",
+    "source_sha256": "0a25a7a8aff362ffbb3b1213630253dcfecc285f1a4122570e87cb0957394478",
+    "packaged_sha256": "0a25a7a8aff362ffbb3b1213630253dcfecc285f1a4122570e87cb0957394478",
+    "change": "byte-identical"
+  },
+  {
+    "file": "checkpoints/closure_full_s2027_selected.pt",
+    "source": "15B_预算感知学习型拓扑优化/20261108_development/checkpoints/closure_full_s2027_selected.pt",
+    "source_sha256": "bf8af3025057621548cb31cc4fdfdd59d0560bc75d1e5c0b7499af51caa76849",
+    "packaged_sha256": "bf8af3025057621548cb31cc4fdfdd59d0560bc75d1e5c0b7499af51caa76849",
+    "change": "byte-identical"
+  },
+  {
+    "file": "checkpoints/local_matched_s2027_selected.pt",
+    "source": "15B_预算感知学习型拓扑优化/20261108_development/checkpoints/local_matched_s2027_selected.pt",
+    "source_sha256": "f5e57b5253468644d3829a76ea7ec426554a10e50c8ca331e0d98a676239e67c",
+    "packaged_sha256": "f5e57b5253468644d3829a76ea7ec426554a10e50c8ca331e0d98a676239e67c",
+    "change": "byte-identical"
+  },
+  {
+    "file": "checkpoints/DensityNet_s2028_best.pt",
+    "source": "14_最终模型冻结与独立测试/20261106_selected10k/checkpoints/DensityNet_s2028_best.pt",
+    "source_sha256": "371f22985dbcb3fd0e04bd9641b6d15503e55587a4a80ca63ad06e0c40b1d5fb",
+    "packaged_sha256": "371f22985dbcb3fd0e04bd9641b6d15503e55587a4a80ca63ad06e0c40b1d5fb",
+    "change": "byte-identical"
+  },
+  {
+    "file": "checkpoints/closure_full_s2028_selected.pt",
+    "source": "15B_预算感知学习型拓扑优化/20261108_development/checkpoints/closure_full_s2028_selected.pt",
+    "source_sha256": "64b67d57c4bf678b94c5ac1e3e6bccc8fb851a20ad38ebc889a2cd1c3115225b",
+    "packaged_sha256": "64b67d57c4bf678b94c5ac1e3e6bccc8fb851a20ad38ebc889a2cd1c3115225b",
+    "change": "byte-identical"
+  },
+  {
+    "file": "checkpoints/local_matched_s2028_selected.pt",
+    "source": "15B_预算感知学习型拓扑优化/20261108_development/checkpoints/local_matched_s2028_selected.pt",
+    "source_sha256": "659a6b1b2e9883127d25857e141a8294779ff26bae452a8eabfc93efe80bc42e",
+    "packaged_sha256": "659a6b1b2e9883127d25857e141a8294779ff26bae452a8eabfc93efe80bc42e",
+    "change": "byte-identical"
+  },
+  {
+    "file": "protocol/local_physics_grams.npz",
+    "source": "05_正式数据构建/20261103_统一协议/protocol/local_physics_grams.npz",
+    "source_sha256": "0caa43b331d7a63c05ea7efef7b34b5267d75d8398f527d43256bc2c27094845",
+    "packaged_sha256": "0caa43b331d7a63c05ea7efef7b34b5267d75d8398f527d43256bc2c27094845",
+    "change": "byte-identical"
+  },
+  {
+    "file": "code/networkB.py",
+    "source": "15B_预算感知学习型拓扑优化/20261108_development/code/networkB.py",
+    "source_sha256": "5afc2b30a92178c3ecaa5604dae698e16662e31fd8fba11ad0c5dd1c9b9b27f4",
+    "packaged_sha256": "ba75a450eb9cc0dd9e1ad13ff7bf89574ffa7703853c481a1bf7598e5ed2ddba",
+    "change": "portability"
+  },
+  {
+    "file": "code/featuresB.py",
+    "source": "15B_预算感知学习型拓扑优化/20261108_development/code/featuresB.py",
+    "source_sha256": "d7a46506cf77d3645021e86b7efda976ef273fb88bdb68582243f902b6a9f10d",
+    "packaged_sha256": "af83f1884b641016aa929723b511df5162923f73f3f2785a87c0dc47d40bbeaa",
+    "change": "portability"
+  },
+  {
+    "file": "code/budget_geometry.py",
+    "source": "09_折外收益监督与预算感知分裂/20261103_development2k_oof/code/budget_geometry.py",
+    "source_sha256": "1179fcf5dd7db2e5fcf5fb8f6968322451d1b6bb619a1c3efcff15e0fbeba9e0",
+    "packaged_sha256": "1179fcf5dd7db2e5fcf5fb8f6968322451d1b6bb619a1c3efcff15e0fbeba9e0",
+    "change": "byte-identical"
+  },
+  {
+    "file": "code/closure15.py",
+    "source": "15A_Oracle细化收益与拓扑瓶颈诊断/20261107_development/code/closure15.py",
+    "source_sha256": "5a89a116e0510eea8c3458057643a1cb6bbaeca9d2bf3aac71a57381f4563571",
+    "packaged_sha256": "2a729141ddc628c109ae4c7c01cc8dea8da61903a4c47ae794b985816cfbd5aa",
+    "change": "portability"
+  },
+  {
+    "file": "code/workerC.py",
+    "source": "15C_预算感知拓扑关键消融与独立确认/20261109/code/workerC.py",
+    "source_sha256": "54a27cd0e01adb784e626c0bf24561bcb3089fed166f1a4dcc0a74bb74555229",
+    "packaged_sha256": "54a27cd0e01adb784e626c0bf24561bcb3089fed166f1a4dcc0a74bb74555229",
+    "change": "byte-identical"
+  },
+  {
+    "file": "examples/development/case_ID01715.npz",
+    "source": "05_正式数据构建/20261103_统一协议/data/validation/01/case_ID01715.npz",
+    "source_sha256": "74f9436274c6581a4dc51cc0e8b243fb30b5d4b07d8fd9b237d9e99b912866da",
+    "packaged_sha256": "74f9436274c6581a4dc51cc0e8b243fb30b5d4b07d8fd9b237d9e99b912866da",
+    "change": "byte-identical"
+  },
+  {
+    "file": "examples/development/case_ID22201.npz",
+    "source": "05_正式数据构建/20261103_统一协议/data/validation/22/case_ID22201.npz",
+    "source_sha256": "7ba3feb1b850fb54a091d0b8b29c05d74c778a0e1b44ea131fbb9be72f5eedd5",
+    "packaged_sha256": "7ba3feb1b850fb54a091d0b8b29c05d74c778a0e1b44ea131fbb9be72f5eedd5",
+    "change": "byte-identical"
+  },
+  {
+    "file": "examples/development/case_ID22241.npz",
+    "source": "05_正式数据构建/20261103_统一协议/data/validation/22/case_ID22241.npz",
+    "source_sha256": "966b0bfa906bd68b274fb5bef46f4949fff6bdd67be5aa3c9dee0c39ae905425",
+    "packaged_sha256": "966b0bfa906bd68b274fb5bef46f4949fff6bdd67be5aa3c9dee0c39ae905425",
+    "change": "byte-identical"
+  },
+  {
+    "file": "examples/development/case_ID22844.npz",
+    "source": "05_正式数据构建/20261103_统一协议/data/validation/22/case_ID22844.npz",
+    "source_sha256": "c61a228ef3caaea1d3b3158a0f8c8d9228911e07234c15e38d7d969233e0eb3f",
+    "packaged_sha256": "c61a228ef3caaea1d3b3158a0f8c8d9228911e07234c15e38d7d969233e0eb3f",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/02_可微正演与递归预算/20261102_基础模块验收/code/balanced_budget.py",
+    "source": "02_可微正演与递归预算/20261102_基础模块验收/code/balanced_budget.py",
+    "source_sha256": "358f8b9dadda875055ed04e0d747d0b39c1986d008458b7edfeefa6e58bfdcf7",
+    "packaged_sha256": "358f8b9dadda875055ed04e0d747d0b39c1986d008458b7edfeefa6e58bfdcf7",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/02_可微正演与递归预算/20261102_基础模块验收/code/torch_gravity.py",
+    "source": "02_可微正演与递归预算/20261102_基础模块验收/code/torch_gravity.py",
+    "source_sha256": "73c243bdfcc7065a9bd9e058238a0576f7ebb50ed8a4e45f8c0f8617bab45710",
+    "packaged_sha256": "73c243bdfcc7065a9bd9e058238a0576f7ebb50ed8a4e45f8c0f8617bab45710",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/05_正式数据构建/20261103_统一协议/code/read_dataset.py",
+    "source": "05_正式数据构建/20261103_统一协议/code/read_dataset.py",
+    "source_sha256": "04d6ec9ca8f897cd881bdcdd59e069a9d78ebdc80d31568b460653637af46649",
+    "packaged_sha256": "04d6ec9ca8f897cd881bdcdd59e069a9d78ebdc80d31568b460653637af46649",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/06_10000组精选数据集/20261103_seed2026/code/dataset_view.py",
+    "source": "06_10000组精选数据集/20261103_seed2026/code/dataset_view.py",
+    "source_sha256": "b6b1ae34de13742807c4915c42a87e410c708d0371e251923dbe91a234372242",
+    "packaged_sha256": "b6b1ae34de13742807c4915c42a87e410c708d0371e251923dbe91a234372242",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/07_基础密度网络与学习型分裂策略/20261103_development2k_v1/code/common.py",
+    "source": "07_基础密度网络与学习型分裂策略/20261103_development2k_v1/code/common.py",
+    "source_sha256": "d79a0d14871537595f61cc4fc76096bba8f6ae902aec8a82b5fb9277819e022e",
+    "packaged_sha256": "d79a0d14871537595f61cc4fc76096bba8f6ae902aec8a82b5fb9277819e022e",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/07_基础密度网络与学习型分裂策略/20261103_development2k_v1/code/networks.py",
+    "source": "07_基础密度网络与学习型分裂策略/20261103_development2k_v1/code/networks.py",
+    "source_sha256": "5ba5db969698562cd7f0804e37dc0f7fcfcbc064708ae8d57d8f68e0e0e4b1b3",
+    "packaged_sha256": "5ba5db969698562cd7f0804e37dc0f7fcfcbc064708ae8d57d8f68e0e0e4b1b3",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/07_基础密度网络与学习型分裂策略/20261103_development2k_v1/code/train_density.py",
+    "source": "07_基础密度网络与学习型分裂策略/20261103_development2k_v1/code/train_density.py",
+    "source_sha256": "29bf547a8c25d8f725b10474ac431fd3fa8e371457a626ffe1cc99b097833169",
+    "packaged_sha256": "29bf547a8c25d8f725b10474ac431fd3fa8e371457a626ffe1cc99b097833169",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/08_分裂头抽样校准与特征消融/20261103_frozen_density_v2/code/common.py",
+    "source": "08_分裂头抽样校准与特征消融/20261103_frozen_density_v2/code/common.py",
+    "source_sha256": "a833717373988aad42f50753ab524bad423e35770ef6cb99cb4e4e11725912bb",
+    "packaged_sha256": "a833717373988aad42f50753ab524bad423e35770ef6cb99cb4e4e11725912bb",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/09_折外收益监督与预算感知分裂/20261103_development2k_oof/code/budget_geometry.py",
+    "source": "09_折外收益监督与预算感知分裂/20261103_development2k_oof/code/budget_geometry.py",
+    "source_sha256": "1179fcf5dd7db2e5fcf5fb8f6968322451d1b6bb619a1c3efcff15e0fbeba9e0",
+    "packaged_sha256": "1179fcf5dd7db2e5fcf5fb8f6968322451d1b6bb619a1c3efcff15e0fbeba9e0",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/09_折外收益监督与预算感知分裂/20261103_development2k_oof/code/common.py",
+    "source": "09_折外收益监督与预算感知分裂/20261103_development2k_oof/code/common.py",
+    "source_sha256": "a4eb1922d3340ebec2d574d05eb4a62184828227d55747084bd084d741358ca1",
+    "packaged_sha256": "a4eb1922d3340ebec2d574d05eb4a62184828227d55747084bd084d741358ca1",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/10_密度拓扑联合预测最小原型/20261103_development2k_joint/code/common.py",
+    "source": "10_密度拓扑联合预测最小原型/20261103_development2k_joint/code/common.py",
+    "source_sha256": "f33269cc3ffe3ba4e62022e8242d8d8844d5536b2d5084ad190e25ebf764ca5c",
+    "packaged_sha256": "8849ef63c720ef820366d056f884e0d43e3964fe4b6fa4f2afdaa3a910dd1504",
+    "change": "portability"
+  },
+  {
+    "file": "training/research/10_密度拓扑联合预测最小原型/20261103_development2k_joint/code/joint_network.py",
+    "source": "10_密度拓扑联合预测最小原型/20261103_development2k_joint/code/joint_network.py",
+    "source_sha256": "ebf5321594100140724bca69161a078da5ffad138d16f35daa124dd79594b431",
+    "packaged_sha256": "ebf5321594100140724bca69161a078da5ffad138d16f35daa124dd79594b431",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/10_密度拓扑联合预测最小原型/20261103_development2k_joint/code/mesh_worker.py",
+    "source": "10_密度拓扑联合预测最小原型/20261103_development2k_joint/code/mesh_worker.py",
+    "source_sha256": "cf7ead48e615079366735c38209e08d3ff189666b1923e0626ddd57eeac75962",
+    "packaged_sha256": "cf7ead48e615079366735c38209e08d3ff189666b1923e0626ddd57eeac75962",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/10_密度拓扑联合预测最小原型/20261103_development2k_joint/code/physics.py",
+    "source": "10_密度拓扑联合预测最小原型/20261103_development2k_joint/code/physics.py",
+    "source_sha256": "4a8b31c7c5e4d4f494ab5bb9c174567bca90aebaf605b9cf6a792ebe127dc5db",
+    "packaged_sha256": "4a8b31c7c5e4d4f494ab5bb9c174567bca90aebaf605b9cf6a792ebe127dc5db",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/10_密度拓扑联合预测最小原型/20261103_development2k_joint/code/planner.py",
+    "source": "10_密度拓扑联合预测最小原型/20261103_development2k_joint/code/planner.py",
+    "source_sha256": "675790f522bbdd5b2b36e825ffb827204d8905d10005d750a18a5bbff9964503",
+    "packaged_sha256": "675790f522bbdd5b2b36e825ffb827204d8905d10005d750a18a5bbff9964503",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/10_密度拓扑联合预测最小原型/20261103_development2k_joint/code/smoke.py",
+    "source": "10_密度拓扑联合预测最小原型/20261103_development2k_joint/code/smoke.py",
+    "source_sha256": "44421bcd197c1c2b3f86bbc4ab0a23862e49889b554aa47ee3f01cb4d90dabbf",
+    "packaged_sha256": "44421bcd197c1c2b3f86bbc4ab0a23862e49889b554aa47ee3f01cb4d90dabbf",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/10_密度拓扑联合预测最小原型/20261103_development2k_joint/code/train_joint.py",
+    "source": "10_密度拓扑联合预测最小原型/20261103_development2k_joint/code/train_joint.py",
+    "source_sha256": "1019308246da6570adbd3b52bc5c3ac40c333997d302d960630d0a74fb8dbd4e",
+    "packaged_sha256": "1019308246da6570adbd3b52bc5c3ac40c333997d302d960630d0a74fb8dbd4e",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/10_密度拓扑联合预测最小原型/20261103_development2k_joint/code/tree_data.py",
+    "source": "10_密度拓扑联合预测最小原型/20261103_development2k_joint/code/tree_data.py",
+    "source_sha256": "3f27033d6440259011e6185ac80ad9fb0a9273584ea3102510f4003ba1e25412",
+    "packaged_sha256": "3f27033d6440259011e6185ac80ad9fb0a9273584ea3102510f4003ba1e25412",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/11_节点密度优化与物理约束/20261104_development2k/code/common.py",
+    "source": "11_节点密度优化与物理约束/20261104_development2k/code/common.py",
+    "source_sha256": "1c5c525c72e64332723d60d6c53ac56c33df420b0798663498403cf3a3483fb5",
+    "packaged_sha256": "1c5c525c72e64332723d60d6c53ac56c33df420b0798663498403cf3a3483fb5",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/11_节点密度优化与物理约束/20261104_development2k/code/density_model.py",
+    "source": "11_节点密度优化与物理约束/20261104_development2k/code/density_model.py",
+    "source_sha256": "666697c1d4272850c56426c465463d63df1bdf577cb22dc7d7f25e32063858ca",
+    "packaged_sha256": "666697c1d4272850c56426c465463d63df1bdf577cb22dc7d7f25e32063858ca",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/11_节点密度优化与物理约束/20261104_development2k/code/fixed_training.py",
+    "source": "11_节点密度优化与物理约束/20261104_development2k/code/fixed_training.py",
+    "source_sha256": "6406b5d00e1b325bffff7c1e6e4aa3821375e4d28122c5675d23b4d6d66c71fa",
+    "packaged_sha256": "6406b5d00e1b325bffff7c1e6e4aa3821375e4d28122c5675d23b4d6d66c71fa",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/11_节点密度优化与物理约束/20261104_development2k/code/profiled_inference.py",
+    "source": "11_节点密度优化与物理约束/20261104_development2k/code/profiled_inference.py",
+    "source_sha256": "ae51b40d2c0af650a2831667d7a46d1d89e4ba0f9103ee8d45fbfe115ea4b4bc",
+    "packaged_sha256": "ae51b40d2c0af650a2831667d7a46d1d89e4ba0f9103ee8d45fbfe115ea4b4bc",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/12_粗层密度增强与轻量GNN/20261104_development2k/code/common.py",
+    "source": "12_粗层密度增强与轻量GNN/20261104_development2k/code/common.py",
+    "source_sha256": "81c0ed9572c53dbd63d39e4f8ee20de5cb57c38d1fb5bbb39d627530358224c2",
+    "packaged_sha256": "81c0ed9572c53dbd63d39e4f8ee20de5cb57c38d1fb5bbb39d627530358224c2",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/12_粗层密度增强与轻量GNN/20261104_development2k/code/diagnose_l3.py",
+    "source": "12_粗层密度增强与轻量GNN/20261104_development2k/code/diagnose_l3.py",
+    "source_sha256": "26128164e0572b2f287fb6ddece7f0eaab776a0796222706b70d532e2a18189f",
+    "packaged_sha256": "26128164e0572b2f287fb6ddece7f0eaab776a0796222706b70d532e2a18189f",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/12_粗层密度增强与轻量GNN/20261104_development2k/code/evaluate12.py",
+    "source": "12_粗层密度增强与轻量GNN/20261104_development2k/code/evaluate12.py",
+    "source_sha256": "a3f8a397c9cdd837c4dd8451ff16077a40ad0f0ece502d78522e736f2bde0d2c",
+    "packaged_sha256": "a3f8a397c9cdd837c4dd8451ff16077a40ad0f0ece502d78522e736f2bde0d2c",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/12_粗层密度增强与轻量GNN/20261104_development2k/code/network12.py",
+    "source": "12_粗层密度增强与轻量GNN/20261104_development2k/code/network12.py",
+    "source_sha256": "86aebe8d60138348a790971704b414e988be5776bfcedee35ed789356e58758d",
+    "packaged_sha256": "86aebe8d60138348a790971704b414e988be5776bfcedee35ed789356e58758d",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/13_7000组训练规模与模型定型/20261105_selected10k/code/common.py",
+    "source": "13_7000组训练规模与模型定型/20261105_selected10k/code/common.py",
+    "source_sha256": "675c8e3372802550d4e2dafeccf0a30f568795cca35eeeb6773dc26ac442cef3",
+    "packaged_sha256": "675c8e3372802550d4e2dafeccf0a30f568795cca35eeeb6773dc26ac442cef3",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/13_7000组训练规模与模型定型/20261105_selected10k/code/data13.py",
+    "source": "13_7000组训练规模与模型定型/20261105_selected10k/code/data13.py",
+    "source_sha256": "6b89b2ad1fd49673a0aee83d44367a7b4a0e114fe8b5c768f87d855927fc7707",
+    "packaged_sha256": "6b89b2ad1fd49673a0aee83d44367a7b4a0e114fe8b5c768f87d855927fc7707",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/13_7000组训练规模与模型定型/20261105_selected10k/code/infer13.py",
+    "source": "13_7000组训练规模与模型定型/20261105_selected10k/code/infer13.py",
+    "source_sha256": "76c906e6cddf87351825e4031d3c891b800829c184a64117c8b94f557508ee19",
+    "packaged_sha256": "76c906e6cddf87351825e4031d3c891b800829c184a64117c8b94f557508ee19",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/13_7000组训练规模与模型定型/20261105_selected10k/code/train13.py",
+    "source": "13_7000组训练规模与模型定型/20261105_selected10k/code/train13.py",
+    "source_sha256": "12dfee5d1d9d12f4db6ce8d44cb77fe73cb624f6ed761481472cf5ffe14faef7",
+    "packaged_sha256": "12dfee5d1d9d12f4db6ce8d44cb77fe73cb624f6ed761481472cf5ffe14faef7",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/14_最终模型冻结与独立测试/20261106_selected10k/code/dense14.py",
+    "source": "14_最终模型冻结与独立测试/20261106_selected10k/code/dense14.py",
+    "source_sha256": "b1688d2a9ff39df64441332bd39d75bd8458be407a8892db7ed13440f60dea92",
+    "packaged_sha256": "b1688d2a9ff39df64441332bd39d75bd8458be407a8892db7ed13440f60dea92",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/14_最终模型冻结与独立测试/20261106_selected10k/code/development14.py",
+    "source": "14_最终模型冻结与独立测试/20261106_selected10k/code/development14.py",
+    "source_sha256": "aae96f8c00271a18beea78c55637edc7d40f959dee48fc9d616c998a76b4816d",
+    "packaged_sha256": "aae96f8c00271a18beea78c55637edc7d40f959dee48fc9d616c998a76b4816d",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/14_最终模型冻结与独立测试/20261106_selected10k/code/evaluation14.py",
+    "source": "14_最终模型冻结与独立测试/20261106_selected10k/code/evaluation14.py",
+    "source_sha256": "780358fb4baa2970c7444ea5a1562322a309c4e3950fd8a3d5c9e8be32f6ab1f",
+    "packaged_sha256": "780358fb4baa2970c7444ea5a1562322a309c4e3950fd8a3d5c9e8be32f6ab1f",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/14_最终模型冻结与独立测试/20261106_selected10k/code/inference14.py",
+    "source": "14_最终模型冻结与独立测试/20261106_selected10k/code/inference14.py",
+    "source_sha256": "135b87d5d611d6e936fdb3570fe63989ecbb68dee447b400d1c6cede14e8abde",
+    "packaged_sha256": "135b87d5d611d6e936fdb3570fe63989ecbb68dee447b400d1c6cede14e8abde",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/14_最终模型冻结与独立测试/20261106_selected10k/code/stage14.py",
+    "source": "14_最终模型冻结与独立测试/20261106_selected10k/code/stage14.py",
+    "source_sha256": "ff67673f8aabe5af174d1d544f1731532407c5342a955aa4ab5308377012f75e",
+    "packaged_sha256": "ff67673f8aabe5af174d1d544f1731532407c5342a955aa4ab5308377012f75e",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/15A_Oracle细化收益与拓扑瓶颈诊断/20261107_development/code/closure15.py",
+    "source": "15A_Oracle细化收益与拓扑瓶颈诊断/20261107_development/code/closure15.py",
+    "source_sha256": "5a89a116e0510eea8c3458057643a1cb6bbaeca9d2bf3aac71a57381f4563571",
+    "packaged_sha256": "5a89a116e0510eea8c3458057643a1cb6bbaeca9d2bf3aac71a57381f4563571",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/15A_Oracle细化收益与拓扑瓶颈诊断/20261107_development/code/common15.py",
+    "source": "15A_Oracle细化收益与拓扑瓶颈诊断/20261107_development/code/common15.py",
+    "source_sha256": "23aa5d032f81001d7a209df3927e1058c93e2a9d321e3d9dbc52de58469da221",
+    "packaged_sha256": "f7a65a63a78c91158d5711b855a3a910cd7aa48e7c780240bbceee1cd9ccc80a",
+    "change": "portability"
+  },
+  {
+    "file": "training/research/15B_预算感知学习型拓扑优化/20261108_development/code/cachedB.py",
+    "source": "15B_预算感知学习型拓扑优化/20261108_development/code/cachedB.py",
+    "source_sha256": "4313759d349e28e824119196405712f1ba07b0704e8bd4532bf873baa218fd16",
+    "packaged_sha256": "4313759d349e28e824119196405712f1ba07b0704e8bd4532bf873baa218fd16",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/15B_预算感知学习型拓扑优化/20261108_development/code/commonB.py",
+    "source": "15B_预算感知学习型拓扑优化/20261108_development/code/commonB.py",
+    "source_sha256": "21874fc62babbe0bf806f08ccd16ac7166d6434342fab8cd8d93184503be6fc4",
+    "packaged_sha256": "d2fe00b7f8c4e2748e6d3376356fe915fc974445500a3351feb8f2df70d9868c",
+    "change": "portability"
+  },
+  {
+    "file": "training/research/15B_预算感知学习型拓扑优化/20261108_development/code/evaluateB.py",
+    "source": "15B_预算感知学习型拓扑优化/20261108_development/code/evaluateB.py",
+    "source_sha256": "e81de395349395a2deb5ea30a6c2a4c66f35f6c02dc2af78063fb31db0886986",
+    "packaged_sha256": "e81de395349395a2deb5ea30a6c2a4c66f35f6c02dc2af78063fb31db0886986",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/15B_预算感知学习型拓扑优化/20261108_development/code/featuresB.py",
+    "source": "15B_预算感知学习型拓扑优化/20261108_development/code/featuresB.py",
+    "source_sha256": "d7a46506cf77d3645021e86b7efda976ef273fb88bdb68582243f902b6a9f10d",
+    "packaged_sha256": "d7a46506cf77d3645021e86b7efda976ef273fb88bdb68582243f902b6a9f10d",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/15B_预算感知学习型拓扑优化/20261108_development/code/generateB.py",
+    "source": "15B_预算感知学习型拓扑优化/20261108_development/code/generateB.py",
+    "source_sha256": "48f33ae5a31ed64b1c67da953add57e2bd62743737286a5afe8321d3f4647bcc",
+    "packaged_sha256": "48f33ae5a31ed64b1c67da953add57e2bd62743737286a5afe8321d3f4647bcc",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/15B_预算感知学习型拓扑优化/20261108_development/code/inferB.py",
+    "source": "15B_预算感知学习型拓扑优化/20261108_development/code/inferB.py",
+    "source_sha256": "7b35bf61d59f2835df5aa98bd98a3b35c83496ee2a1e73b84917ee5b21d34c02",
+    "packaged_sha256": "7b35bf61d59f2835df5aa98bd98a3b35c83496ee2a1e73b84917ee5b21d34c02",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/15B_预算感知学习型拓扑优化/20261108_development/code/labels_workerB.py",
+    "source": "15B_预算感知学习型拓扑优化/20261108_development/code/labels_workerB.py",
+    "source_sha256": "62e80eaca264ba09dd2dfab71be19db752d7993fd43d7bc5887cb4b0decf2a53",
+    "packaged_sha256": "62e80eaca264ba09dd2dfab71be19db752d7993fd43d7bc5887cb4b0decf2a53",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/15B_预算感知学习型拓扑优化/20261108_development/code/networkB.py",
+    "source": "15B_预算感知学习型拓扑优化/20261108_development/code/networkB.py",
+    "source_sha256": "5afc2b30a92178c3ecaa5604dae698e16662e31fd8fba11ad0c5dd1c9b9b27f4",
+    "packaged_sha256": "5afc2b30a92178c3ecaa5604dae698e16662e31fd8fba11ad0c5dd1c9b9b27f4",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/15B_预算感知学习型拓扑优化/20261108_development/code/plannerB.py",
+    "source": "15B_预算感知学习型拓扑优化/20261108_development/code/plannerB.py",
+    "source_sha256": "cb3498250024154610378984f5523e7e827ec58f932cdc1034b6f5a333b76a0b",
+    "packaged_sha256": "cb3498250024154610378984f5523e7e827ec58f932cdc1034b6f5a333b76a0b",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/15B_预算感知学习型拓扑优化/20261108_development/code/trainB.py",
+    "source": "15B_预算感知学习型拓扑优化/20261108_development/code/trainB.py",
+    "source_sha256": "4c124a80584c78955fb7d9d77dc6cbd7719309e963f27df0a867ba5ff2a87592",
+    "packaged_sha256": "4c124a80584c78955fb7d9d77dc6cbd7719309e963f27df0a867ba5ff2a87592",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/15B_预算感知学习型拓扑优化/20261108_development/code/train_localB.py",
+    "source": "15B_预算感知学习型拓扑优化/20261108_development/code/train_localB.py",
+    "source_sha256": "1ce11cc109d75606b86ea2dd480dae9a0dfff558f55f852916bb4bb32aac2d07",
+    "packaged_sha256": "1ce11cc109d75606b86ea2dd480dae9a0dfff558f55f852916bb4bb32aac2d07",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/15B_预算感知学习型拓扑优化/20261108_development/code/workerB.py",
+    "source": "15B_预算感知学习型拓扑优化/20261108_development/code/workerB.py",
+    "source_sha256": "d694a0028357e323b2fc5e4f7a85465dcddc32f2b983279227eae6fc2006d883",
+    "packaged_sha256": "d694a0028357e323b2fc5e4f7a85465dcddc32f2b983279227eae6fc2006d883",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/15C_预算感知拓扑关键消融与独立确认/20261109/code/commonC.py",
+    "source": "15C_预算感知拓扑关键消融与独立确认/20261109/code/commonC.py",
+    "source_sha256": "1a5aa83b1712c1b2a7683143a8c6b6dbbfb1f928c2fc9f8a7e31c43eb3f5389b",
+    "packaged_sha256": "1a5aa83b1712c1b2a7683143a8c6b6dbbfb1f928c2fc9f8a7e31c43eb3f5389b",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/15C_预算感知拓扑关键消融与独立确认/20261109/code/liveC.py",
+    "source": "15C_预算感知拓扑关键消融与独立确认/20261109/code/liveC.py",
+    "source_sha256": "690a5ce16d4c82463aae8f8352cff336d2d13e3ae4de4686e627961db36dd3ff",
+    "packaged_sha256": "690a5ce16d4c82463aae8f8352cff336d2d13e3ae4de4686e627961db36dd3ff",
+    "change": "byte-identical"
+  },
+  {
+    "file": "training/research/15C_预算感知拓扑关键消融与独立确认/20261109/code/workerC.py",
+    "source": "15C_预算感知拓扑关键消融与独立确认/20261109/code/workerC.py",
+    "source_sha256": "54a27cd0e01adb784e626c0bf24561bcb3089fed166f1a4dcc0a74bb74555229",
+    "packaged_sha256": "54a27cd0e01adb784e626c0bf24561bcb3089fed166f1a4dcc0a74bb74555229",
+    "change": "byte-identical"
+  }
+]

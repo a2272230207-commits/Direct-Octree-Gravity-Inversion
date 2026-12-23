@@ -1,0 +1,28 @@
+{
+  "fitted_on": "this view training IDs only",
+  "training_models": 7000,
+  "selection_seed": 2026,
+  "training_manifest_sha256": "f1215b3187f599ed1e168b4dcf28be3e634de68a1248504a6cd1e78e60ccf040",
+  "source_protocol_sha256": "4ef1a30e7e3a42921aec66adec5b45e8e0873fea15b26dce607cf07bb160f2c7",
+  "sufficient_statistics_source_sha256": "b0fed4863a686c15e314eccc2c0d51d2f96823f743b1256895184d75c6063e97",
+  "validation_models_used": 0,
+  "test_models_used": 0,
+  "target_density_scaling": "physical g/cm3, density statistics recorded but not automatically applied",
+  "channels": {
+    "gz": {
+      "mean": -0.47290032031180496,
+      "std": 0.3645566116770786,
+      "values_count": 17500000
+    },
+    "thdr": {
+      "mean": 0.0024590067560722084,
+      "std": 0.0018372180903642743,
+      "values_count": 17500000
+    },
+    "density": {
+      "mean": 0.04561216820750906,
+      "std": 0.07937630458637049,
+      "values_count": 1835008000
+    }
+  }
+}

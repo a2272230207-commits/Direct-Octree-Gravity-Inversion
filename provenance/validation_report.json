@@ -1,0 +1,191 @@
+{
+  "platform": "Windows-10-10.0.26300-SP0",
+  "model_families": [
+    "D0",
+    "D1",
+    "S0",
+    "F1",
+    "FG3",
+    "FG1"
+  ],
+  "checkpoint_files": 21,
+  "formal_test_examples": [
+    2159,
+    6715,
+    24374
+  ],
+  "development_examples": [
+    1715,
+    22201,
+    22241,
+    22844
+  ],
+  "training_source_included": true,
+  "original_training_modules": 52,
+  "training_executed": false,
+  "original_material_layout_checks": [
+    "direct",
+    "dense",
+    "closure",
+    "local"
+  ],
+  "training_imports_checked": [
+    "train13",
+    "dense14",
+    "trainB",
+    "train_localB"
+  ],
+  "full_evaluation_import_checked": true,
+  "historical_inputs_modified": false,
+  "full_training_data_included": false,
+  "recomputed_metrics": [
+    "density_RelL2",
+    "density_RMSE_g_cm3",
+    "density_correlation",
+    "density_RMSE_0_150m",
+    "density_RMSE_150_300m",
+    "density_RMSE_300_500m"
+  ],
+  "tolerances": {
+    "density_RelL2": 5e-06,
+    "density_correlation": 5e-06,
+    "density_RMSE_g_cm3": 5e-07
+  },
+  "numerical_checks": {
+    "main_cpu": {
+      "runs": 117,
+      "protocol": "main",
+      "device": "cpu",
+      "python": "3.11.5",
+      "torch": "2.6.0+cpu",
+      "numpy": "2.4.6",
+      "all_historical_checks_passed": true,
+      "training_executed": false,
+      "metrics": [
+        "density_RelL2",
+        "density_RMSE_g_cm3",
+        "density_correlation",
+        "density_RMSE_0_150m",
+        "density_RMSE_150_300m",
+        "density_RMSE_300_500m"
+      ],
+      "gravity_metrics_recomputed": false,
+      "maximum_absolute_differences": {
+        "density_RelL2": 1.1920928955078125e-07,
+        "density_RMSE_g_cm3": 1.1175870895385742e-08,
+        "density_correlation": 2.980232238769531e-07,
+        "density_RMSE_0_150m": 7.450580596923828e-09,
+        "density_RMSE_150_300m": 1.1175870895385742e-08,
+        "density_RMSE_300_500m": 1.4901161193847656e-08
+      }
+    },
+    "main_cuda": {
+      "runs": 117,
+      "protocol": "main",
+      "device": "cuda",
+      "python": "3.10.20",
+      "torch": "2.12.0.dev20260408+cu128",
+      "numpy": "1.26.4",
+      "all_historical_checks_passed": true,
+      "training_executed": false,
+      "metrics": [
+        "density_RelL2",
+        "density_RMSE_g_cm3",
+        "density_correlation",
+        "density_RMSE_0_150m",
+        "density_RMSE_150_300m",
+        "density_RMSE_300_500m"
+      ],
+      "gravity_metrics_recomputed": false,
+      "maximum_absolute_differences": {
+        "density_RelL2": 0.0,
+        "density_RMSE_g_cm3": 0.0,
+        "density_correlation": 0.0,
+        "density_RMSE_0_150m": 0.0,
+        "density_RMSE_150_300m": 0.0,
+        "density_RMSE_300_500m": 0.0
+      }
+    },
+    "policy_cpu_selected": {
+      "runs": 24,
+      "protocol": "closure",
+      "device": "cpu",
+      "python": "3.11.5",
+      "torch": "2.6.0+cpu",
+      "numpy": "2.4.6",
+      "all_historical_checks_passed": true,
+      "training_executed": false,
+      "metrics": [
+        "density_RelL2",
+        "density_RMSE_g_cm3",
+        "density_correlation",
+        "density_RMSE_0_150m",
+        "density_RMSE_150_300m",
+        "density_RMSE_300_500m"
+      ],
+      "gravity_metrics_recomputed": false,
+      "maximum_absolute_differences": {
+        "density_RelL2": 8.940696716308594e-08,
+        "density_RMSE_g_cm3": 3.725290388667535e-09,
+        "density_correlation": 1.7881393432617188e-07,
+        "density_RMSE_0_150m": 3.725290353973065e-09,
+        "density_RMSE_150_300m": 3.725290392136982e-09,
+        "density_RMSE_300_500m": 7.450580555290465e-09
+      }
+    },
+    "policy_cuda": {
+      "runs": 27,
+      "protocol": "closure",
+      "device": "cuda",
+      "python": "3.10.20",
+      "torch": "2.12.0.dev20260408+cu128",
+      "numpy": "1.26.4",
+      "all_historical_checks_passed": true,
+      "training_executed": false,
+      "metrics": [
+        "density_RelL2",
+        "density_RMSE_g_cm3",
+        "density_correlation",
+        "density_RMSE_0_150m",
+        "density_RMSE_150_300m",
+        "density_RMSE_300_500m"
+      ],
+      "gravity_metrics_recomputed": false,
+      "maximum_absolute_differences": {
+        "density_RelL2": 5.960464477539063e-08,
+        "density_RMSE_g_cm3": 3.725290381728641e-09,
+        "density_correlation": 1.1920928955078125e-07,
+        "density_RMSE_0_150m": 1.8626451180059345e-09,
+        "density_RMSE_150_300m": 3.72529032621749e-09,
+        "density_RMSE_300_500m": 9.020562075079397e-17
+      }
+    },
+    "closure_allpolicies_first": {
+      "runs": 9,
+      "protocol": "closure",
+      "device": "cpu",
+      "python": "3.11.5",
+      "torch": "2.6.0+cpu",
+      "numpy": "2.4.6",
+      "all_historical_checks_passed": true,
+      "training_executed": false,
+      "metrics": [
+        "density_RelL2",
+        "density_RMSE_g_cm3",
+        "density_correlation",
+        "density_RMSE_0_150m",
+        "density_RMSE_150_300m",
+        "density_RMSE_300_500m"
+      ],
+      "gravity_metrics_recomputed": false,
+      "maximum_absolute_differences": {
+        "density_RelL2": 5.960464477539063e-08,
+        "density_RMSE_g_cm3": 3.725290319278596e-09,
+        "density_correlation": 2.384185791015625e-07,
+        "density_RMSE_0_150m": 1.8626451978032144e-09,
+        "density_RMSE_150_300m": 3.725290392136982e-09,
+        "density_RMSE_300_500m": 3.725290388667535e-09
+      }
+    }
+  }
+}

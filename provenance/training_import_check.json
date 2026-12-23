@@ -1,0 +1,38 @@
+[
+  {
+    "entry": "train13",
+    "imported": true,
+    "source_files": 19,
+    "training_executed": false
+  },
+  {
+    "entry": "dense14",
+    "imported": true,
+    "source_files": 24,
+    "training_executed": false
+  },
+  {
+    "entry": "trainB",
+    "imported": true,
+    "source_files": 10,
+    "training_executed": false
+  },
+  {
+    "entry": "train_localB",
+    "imported": true,
+    "source_files": 11,
+    "training_executed": false
+  },
+  {
+    "entry": "evaluation14",
+    "imported": true,
+    "source_files": 24,
+    "training_executed": false
+  },
+  {
+    "entry": "workerC",
+    "imported": true,
+    "source_files": 15,
+    "training_executed": false
+  }
+]

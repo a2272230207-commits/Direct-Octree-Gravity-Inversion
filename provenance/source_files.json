@@ -1,0 +1,205 @@
+[
+  {
+    "file": "code/tree_data.py",
+    "source": "10_密度拓扑联合预测最小原型/20261103_development2k_joint/code/tree_data.py",
+    "source_sha256": "3f27033d6440259011e6185ac80ad9fb0a9273584ea3102510f4003ba1e25412",
+    "packaged_sha256": "3f27033d6440259011e6185ac80ad9fb0a9273584ea3102510f4003ba1e25412",
+    "change": "byte-identical"
+  },
+  {
+    "file": "code/joint_network.py",
+    "source": "10_密度拓扑联合预测最小原型/20261103_development2k_joint/code/joint_network.py",
+    "source_sha256": "ebf5321594100140724bca69161a078da5ffad138d16f35daa124dd79594b431",
+    "packaged_sha256": "ebf5321594100140724bca69161a078da5ffad138d16f35daa124dd79594b431",
+    "change": "byte-identical"
+  },
+  {
+    "file": "code/planner.py",
+    "source": "10_密度拓扑联合预测最小原型/20261103_development2k_joint/code/planner.py",
+    "source_sha256": "675790f522bbdd5b2b36e825ffb827204d8905d10005d750a18a5bbff9964503",
+    "packaged_sha256": "675790f522bbdd5b2b36e825ffb827204d8905d10005d750a18a5bbff9964503",
+    "change": "byte-identical"
+  },
+  {
+    "file": "code/mesh_worker.py",
+    "source": "10_密度拓扑联合预测最小原型/20261103_development2k_joint/code/mesh_worker.py",
+    "source_sha256": "cf7ead48e615079366735c38209e08d3ff189666b1923e0626ddd57eeac75962",
+    "packaged_sha256": "cf7ead48e615079366735c38209e08d3ff189666b1923e0626ddd57eeac75962",
+    "change": "byte-identical"
+  },
+  {
+    "file": "code/density_model.py",
+    "source": "11_节点密度优化与物理约束/20261104_development2k/code/density_model.py",
+    "source_sha256": "666697c1d4272850c56426c465463d63df1bdf577cb22dc7d7f25e32063858ca",
+    "packaged_sha256": "666697c1d4272850c56426c465463d63df1bdf577cb22dc7d7f25e32063858ca",
+    "change": "byte-identical"
+  },
+  {
+    "file": "code/balanced_budget.py",
+    "source": "02_可微正演与递归预算/20261102_基础模块验收/code/balanced_budget.py",
+    "source_sha256": "358f8b9dadda875055ed04e0d747d0b39c1986d008458b7edfeefa6e58bfdcf7",
+    "packaged_sha256": "358f8b9dadda875055ed04e0d747d0b39c1986d008458b7edfeefa6e58bfdcf7",
+    "change": "byte-identical"
+  },
+  {
+    "file": "code/network12.py",
+    "source": "12_粗层密度增强与轻量GNN/20261104_development2k/code/network12.py",
+    "source_sha256": "86aebe8d60138348a790971704b414e988be5776bfcedee35ed789356e58758d",
+    "packaged_sha256": "b576776a206f00db8c49c2043949bd18f71d6472a4f1cf4c5929cc580115c455",
+    "change": "portability"
+  },
+  {
+    "file": "code/profiled_inference.py",
+    "source": "11_节点密度优化与物理约束/20261104_development2k/code/profiled_inference.py",
+    "source_sha256": "ae51b40d2c0af650a2831667d7a46d1d89e4ba0f9103ee8d45fbfe115ea4b4bc",
+    "packaged_sha256": "50720d72821c704e54619e703bc82865d8d20dd62f778dd341cedf85b0ebc975",
+    "change": "portability"
+  },
+  {
+    "file": "protocol/geometry.npz",
+    "source": "05_正式数据构建/20261103_统一协议/protocol/geometry.npz",
+    "source_sha256": "8ecc5b1e7820047e13fb110b85b7e5be57873d694a36b8b8f070d5f20950ad92",
+    "packaged_sha256": "8ecc5b1e7820047e13fb110b85b7e5be57873d694a36b8b8f070d5f20950ad92",
+    "change": "byte-identical"
+  },
+  {
+    "file": "protocol/score_lookup_geometry.npz",
+    "source": "08_分裂头抽样校准与特征消融/20261103_frozen_density_v2/protocol/score_lookup_geometry.npz",
+    "source_sha256": "06ff3b7436293a106786be78c651ee7cbd32370c4d9f9c7ca81943f33a93b771",
+    "packaged_sha256": "06ff3b7436293a106786be78c651ee7cbd32370c4d9f9c7ca81943f33a93b771",
+    "change": "byte-identical"
+  },
+  {
+    "file": "configs/normalization_train7000_only.json",
+    "source": "06_10000组精选数据集/20261103_seed2026/configs/normalization_train7000_only.json",
+    "source_sha256": "cc187cd23025cdf0a1842d82af96e49ec65b463ab5f045439e954d94d7d443a0",
+    "packaged_sha256": "cc187cd23025cdf0a1842d82af96e49ec65b463ab5f045439e954d94d7d443a0",
+    "change": "byte-identical"
+  },
+  {
+    "file": "checkpoints/S0_s2026_C.pt",
+    "source": "13_7000组训练规模与模型定型/20261105_selected10k/checkpoints/S0_s2026_C.pt",
+    "source_sha256": "2b5e16bc7e8d74509cee3fa29d61e395a53a30a07856d9e65f27daeafae403c7",
+    "packaged_sha256": "2b5e16bc7e8d74509cee3fa29d61e395a53a30a07856d9e65f27daeafae403c7",
+    "change": "byte-identical"
+  },
+  {
+    "file": "checkpoints/S0_s2027_C.pt",
+    "source": "13_7000组训练规模与模型定型/20261105_selected10k/checkpoints/S0_s2027_C.pt",
+    "source_sha256": "91831844b774eb26bdddb7346cf6725434a1dfc1d69c177a92fad658cd0e5f35",
+    "packaged_sha256": "91831844b774eb26bdddb7346cf6725434a1dfc1d69c177a92fad658cd0e5f35",
+    "change": "byte-identical"
+  },
+  {
+    "file": "checkpoints/S0_s2028_C.pt",
+    "source": "13_7000组训练规模与模型定型/20261105_selected10k/checkpoints/S0_s2028_C.pt",
+    "source_sha256": "e2d9ffd5433107f1efaad740002bd24e9d4ab44eebf01f2ba5039bd7d4ada7fe",
+    "packaged_sha256": "e2d9ffd5433107f1efaad740002bd24e9d4ab44eebf01f2ba5039bd7d4ada7fe",
+    "change": "byte-identical"
+  },
+  {
+    "file": "checkpoints/F1_s2026_C.pt",
+    "source": "13_7000组训练规模与模型定型/20261105_selected10k/checkpoints/F1_s2026_C.pt",
+    "source_sha256": "2e7559b5b508e5604c87a1b8040a036ad9a59d1f1bb15a6d7fee4697ab8614ef",
+    "packaged_sha256": "2e7559b5b508e5604c87a1b8040a036ad9a59d1f1bb15a6d7fee4697ab8614ef",
+    "change": "byte-identical"
+  },
+  {
+    "file": "checkpoints/F1_s2027_C.pt",
+    "source": "13_7000组训练规模与模型定型/20261105_selected10k/checkpoints/F1_s2027_C.pt",
+    "source_sha256": "af86fabb46eb3e12af2b18beb3d3f0b3deecf48193cc8226b1d3ab2741ccf0df",
+    "packaged_sha256": "af86fabb46eb3e12af2b18beb3d3f0b3deecf48193cc8226b1d3ab2741ccf0df",
+    "change": "byte-identical"
+  },
+  {
+    "file": "checkpoints/F1_s2028_C.pt",
+    "source": "13_7000组训练规模与模型定型/20261105_selected10k/checkpoints/F1_s2028_C.pt",
+    "source_sha256": "3eacc3c302b061a01ca75d6864ea101bdc526304f597174e37d541a6213f7f18",
+    "packaged_sha256": "3eacc3c302b061a01ca75d6864ea101bdc526304f597174e37d541a6213f7f18",
+    "change": "byte-identical"
+  },
+  {
+    "file": "checkpoints/FG3_s2026_C.pt",
+    "source": "13_7000组训练规模与模型定型/20261105_selected10k/checkpoints/FG3_s2026_C.pt",
+    "source_sha256": "ebf5324e216bbb530de4adf6154f4a78d32bf7ccc7fec3c28feb9ed2126ce821",
+    "packaged_sha256": "ebf5324e216bbb530de4adf6154f4a78d32bf7ccc7fec3c28feb9ed2126ce821",
+    "change": "byte-identical"
+  },
+  {
+    "file": "checkpoints/FG3_s2027_C.pt",
+    "source": "13_7000组训练规模与模型定型/20261105_selected10k/checkpoints/FG3_s2027_C.pt",
+    "source_sha256": "984a6f4f9b06d08d01f32cba892b11ac870707430f356d08dacadd07d5b38990",
+    "packaged_sha256": "984a6f4f9b06d08d01f32cba892b11ac870707430f356d08dacadd07d5b38990",
+    "change": "byte-identical"
+  },
+  {
+    "file": "checkpoints/FG3_s2028_C.pt",
+    "source": "13_7000组训练规模与模型定型/20261105_selected10k/checkpoints/FG3_s2028_C.pt",
+    "source_sha256": "e2926487e353b5b420248889f3a6fe6b842d1b74668f8b7c668d42a0e29d3f79",
+    "packaged_sha256": "e2926487e353b5b420248889f3a6fe6b842d1b74668f8b7c668d42a0e29d3f79",
+    "change": "byte-identical"
+  },
+  {
+    "file": "checkpoints/FG1_s2026_C.pt",
+    "source": "13_7000组训练规模与模型定型/20261105_selected10k/checkpoints/FG1_s2026_C.pt",
+    "source_sha256": "4bc0660e789e89bc2bbe5ebdd83772fc52637d8c81902a0d04ea654b502035f4",
+    "packaged_sha256": "4bc0660e789e89bc2bbe5ebdd83772fc52637d8c81902a0d04ea654b502035f4",
+    "change": "byte-identical"
+  },
+  {
+    "file": "checkpoints/FG1_s2027_C.pt",
+    "source": "13_7000组训练规模与模型定型/20261105_selected10k/checkpoints/FG1_s2027_C.pt",
+    "source_sha256": "53f4a7db613c6c3cf9733042737f2e3a6b9cdda9eb6679459da19e62748038ba",
+    "packaged_sha256": "53f4a7db613c6c3cf9733042737f2e3a6b9cdda9eb6679459da19e62748038ba",
+    "change": "byte-identical"
+  },
+  {
+    "file": "checkpoints/FG1_s2028_C.pt",
+    "source": "13_7000组训练规模与模型定型/20261105_selected10k/checkpoints/FG1_s2028_C.pt",
+    "source_sha256": "62f9566d07ac90c3c131b337b6248b42deab4e7f0896f3b76c200883bb0e652e",
+    "packaged_sha256": "62f9566d07ac90c3c131b337b6248b42deab4e7f0896f3b76c200883bb0e652e",
+    "change": "byte-identical"
+  },
+  {
+    "file": "examples/case_ID02159.npz",
+    "source": "05_正式数据构建/20261103_统一协议/data/test/02/case_ID02159.npz",
+    "source_sha256": "2fc2e2089fbd5fec3e7a7f95dd56564454154bbf873ab8138d657213a4d23f6e",
+    "packaged_sha256": "2fc2e2089fbd5fec3e7a7f95dd56564454154bbf873ab8138d657213a4d23f6e",
+    "change": "byte-identical"
+  },
+  {
+    "file": "examples/case_ID06715.npz",
+    "source": "05_正式数据构建/20261103_统一协议/data/test/06/case_ID06715.npz",
+    "source_sha256": "397c7a514ad02c3f3c8e508e70e47d0402211998ed55346ba25df012be2cf223",
+    "packaged_sha256": "397c7a514ad02c3f3c8e508e70e47d0402211998ed55346ba25df012be2cf223",
+    "change": "byte-identical"
+  },
+  {
+    "file": "examples/case_ID24374.npz",
+    "source": "05_正式数据构建/20261103_统一协议/data/test/24/case_ID24374.npz",
+    "source_sha256": "1e05e0df3fb96af0c9374efd694b53819600e4362722ed2fbfa8c32f23ef6c39",
+    "packaged_sha256": "1e05e0df3fb96af0c9374efd694b53819600e4362722ed2fbfa8c32f23ef6c39",
+    "change": "byte-identical"
+  },
+  {
+    "file": "reference/paper_test_metrics.csv",
+    "source": "14_最终模型冻结与独立测试/20261106_selected10k/tables/paper_test_metrics.csv",
+    "source_sha256": "792fcb7adeda2065d8b76a1a08fb48765c7189e4764b9426b9d47fc9ca1bcf6c",
+    "packaged_sha256": "792fcb7adeda2065d8b76a1a08fb48765c7189e4764b9426b9d47fc9ca1bcf6c",
+    "change": "byte-identical"
+  },
+  {
+    "file": "reference/test_by_seed.csv",
+    "source": "14_最终模型冻结与独立测试/20261106_selected10k/tables/test_by_seed.csv",
+    "source_sha256": "0bbc2cbdccea2bec253b7f955641084a8a2772a1ebfd7fca7777eb97ab988545",
+    "packaged_sha256": "0bbc2cbdccea2bec253b7f955641084a8a2772a1ebfd7fca7777eb97ab988545",
+    "change": "byte-identical"
+  },
+  {
+    "file": "reference/test_three_seed_summary.csv",
+    "source": "14_最终模型冻结与独立测试/20261106_selected10k/tables/test_three_seed_summary.csv",
+    "source_sha256": "a438c2581c14492dce001302d8fefb1cd3eb1fd6bd9a370c21b7c86e271be974",
+    "packaged_sha256": "a438c2581c14492dce001302d8fefb1cd3eb1fd6bd9a370c21b7c86e271be974",
+    "change": "byte-identical"
+  }
+]

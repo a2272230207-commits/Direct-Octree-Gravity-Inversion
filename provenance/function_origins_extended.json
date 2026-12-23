@@ -1,0 +1,58 @@
+[
+  {
+    "source": "14_最终模型冻结与独立测试/20261106_selected10k/code/inference14.py",
+    "source_sha256": "135b87d5d611d6e936fdb3570fe63989ecbb68dee447b400d1c6cede14e8abde",
+    "functions": [
+      "Grid"
+    ],
+    "file": "code/grid.py",
+    "change": "Class extracted with its original body"
+  },
+  {
+    "source": "14_最终模型冻结与独立测试/20261106_selected10k/code/inference14.py",
+    "source_sha256": "135b87d5d611d6e936fdb3570fe63989ecbb68dee447b400d1c6cede14e8abde",
+    "functions": [
+      "dense_prediction",
+      "dense_compression"
+    ],
+    "file": "code/dense_inference.py",
+    "change": "Functions extracted with device-aware memory and synchronization helpers"
+  },
+  {
+    "source": "15B_预算感知学习型拓扑优化/20261108_development/code/inferB.py",
+    "source_sha256": "7b35bf61d59f2835df5aa98bd98a3b35c83496ee2a1e73b84917ee5b21d34c02",
+    "functions": [
+      "grams",
+      "live_predict"
+    ],
+    "file": "code/policy_inference.py",
+    "change": "Functions extracted with repository paths and CPU/CUDA runtime adapter"
+  },
+  {
+    "source": "15B_预算感知学习型拓扑优化/20261108_development/code/plannerB.py",
+    "source_sha256": "cb3498250024154610378984f5523e7e827ec58f932cdc1034b6f5a333b76a0b",
+    "functions": [
+      "BudgetPlanner"
+    ],
+    "file": "code/policy_planner.py",
+    "change": "Class extracted with local imports"
+  },
+  {
+    "source": "15C_预算感知拓扑关键消融与独立确认/20261109/code/liveC.py",
+    "source_sha256": "690a5ce16d4c82463aae8f8352cff336d2d13e3ae4de4686e627961db36dd3ff",
+    "functions": [
+      "Planner"
+    ],
+    "file": "code/policy_planner.py",
+    "change": "Class extracted with local imports"
+  },
+  {
+    "source": "07_基础密度网络与学习型分裂策略/20261103_development2k_v1/code/train_density.py",
+    "source_sha256": "29bf547a8c25d8f725b10474ac431fd3fa8e371457a626ffe1cc99b097833169",
+    "functions": [
+      "metric_rows"
+    ],
+    "file": "code/metrics.py",
+    "change": "Density-only metric formulas retained, gravity-dependent metrics omitted"
+  }
+]
